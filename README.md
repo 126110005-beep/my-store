@@ -18,6 +18,17 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Supabase setup
+
+Create a Supabase project and add these values to `.env.local`:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=<your-project-url>
+NEXT_PUBLIC_SUPABASE_ANON_KEY=<your-publishable-or-anon-key>
+```
+
+Apply `supabase/migrations/20261128124600_create_products.sql` in the Supabase SQL editor or through the Supabase CLI. Restart `npm run dev` after changing environment variables.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
